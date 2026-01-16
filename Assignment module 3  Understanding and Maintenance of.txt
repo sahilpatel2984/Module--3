@@ -1,0 +1,141 @@
+Assignment module 3  Understanding and Maintenance of
+
+
+1. What is the primary function of a router in a computer network?
+a) Assigning IP addresses to devices
+b) Providing wireless connectivity to devices
+c) Forwarding data packets between networks
+d) Managing user authentication and access control
+
+Ans  = C
+2. What is the purpose of DNS (Domain Name System) in a computer
+network?
+a) Encrypting data transmissions for security
+b) Assigning IP addresses to devices dynamically
+c) Converting domain names to IP addresses
+d) Routing data
+packets between network segments
+
+Ans =C
+
+3. What type of network topology uses a centralized hub or switch to
+connect all devices?
+a) Star
+b) Bus
+c) Ring
+d) Mesh
+
+Ans=A
+
+4. Which network protocol is commonly used for securely accessing and transferring files over a network?
+a) HTTP
+b) FTP
+c) SMTP
+d) POP3
+
+Ans=B
+
+5. True or False: A firewall is a hardware or software-based security system
+that monitors and controls incoming and outgoing network traffic based
+on predetermined security rules.
+
+=True
+
+6. True or False: DHCP (Dynamic Host Configuration Protocol) assigns
+static IP addresses to network devices automatically.
+
+=False
+
+7. True or False: VLANs (Virtual Local Area Networks) enable network
+segmentation by dividing a single physical network into multiple logical
+networks.
+
+=True
+
+8. Explain the difference between a hub and a switch in a computer
+network.
+
+=	| Feature          			Hub                                      	 		Switch                                   |
+| 	| **Function**  		  Broadcasts data to all devices           		 Sends data only to the intended device   |
+| 	**Efficiency**   	 Less efficient, can cause collisions     	 More efficient, reduces collisions       |
+| 	**Intelligence** 	 No intelligence, works at physical layer |	Operates at data link layer, intelligent |
+|	 **Use**          		Small, simple networks                   		 Modern networks, faster and reliable     |
+
+
+9. Describe the process of troubleshooting network connectivity issues.
+
+=Step 1: Check physical connections (cables, ports, Wi-Fi)
+Step 2: Verify IP configuration (use ipconfig or network settings)
+Step 3: Ping devices or websites to test connectivity
+Step 4: Check router/modem and restart if needed
+Step 5: Disable/Enable network adapter
+Step 6: Check for firewall or antivirus blocking network
+Step 7: Update drivers for network adapter
+Step 8: Contact ISP if problem persists
+
+Short version:
+Check cables → IP → ping → router → adapter → firewall → drivers → ISP. 
+
+
+10. Demonstrate how to configure a wireless router's security settings to
+enhance network security.
+
+=Step 1: Access Router Settings
+
+Connect to your router via Wi-Fi or Ethernet.
+Open a web browser and enter the router’s IP (usually 192.168.0.1 or 192.168.1.1).
+Log in using admin username and password.
+
+Step 2: Change Default Admin Credentials
+
+Go to Administration or Settings.
+Change default username and password to something strong.
+
+Step 3: Enable WPA3/WPA2 Encryption
+
+Go to Wireless Settings → Security.
+Select WPA3 (best) or WPA2 if WPA3 is unavailable.
+Set a strong Wi-Fi password (mix of letters, numbers, symbols).
+
+Step 4: Disable WPS (Wi-Fi Protected Setup)
+
+WPS can be exploited; turn it OFF in settings.
+
+Step 5: Change Default SSID (Wi-Fi Name)
+
+Avoid using default router name (like “TP-Link123”).
+Use a unique name without personal info.
+
+Step 6: Enable Firewall
+
+Turn on router’s firewall to block unwanted access.
+
+Step 7: Optional Advanced Settings
+
+MAC Address Filtering – Allow only specific devices.
+Guest Network – Isolate guest devices from main network.
+Firmware Update – Keep router firmware up-to-date.
+
+
+11. Discuss the importance of network documentation and provide
+examples of information that should be documented.
+
+=Network documentation is critical for managing, troubleshooting, and scaling a network efficiently. It ensures that network administrators and IT staff can understand the network setup, detect problems quickly, and maintain security.
+
+Importance:
+
+Troubleshooting – Makes it easier to locate and fix network issues.
+Maintenance – Helps with updates, upgrades, or configuration changes.
+Security – Identifies devices, access points, and potential vulnerabilities.
+Planning & Expansion – Assists in adding new devices or expanding the network without confusion.
+Compliance & Auditing – Meets regulatory or organizational requirements.
+
+
+Examples of Information to Document:
+Network Topology – Diagram showing connections between devices.
+IP Addressing – List of static IPs and DHCP ranges.
+Device Inventory – Routers, switches, servers, printers, etc.
+Configuration Settings – Router, firewall, switch configurations.
+Passwords & Access Credentials – Stored securely for authorized personnel.
+Maintenance Logs – Changes, updates, or repairs performed.
+VLAN and Subnet Information – Logical network segmentation.
